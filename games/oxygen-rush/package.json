@@ -1,0 +1,19 @@
+{
+  "name": "oxygen-rush",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fully working Phaser 4 survival game — reach the airlock before your oxygen runs out.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
